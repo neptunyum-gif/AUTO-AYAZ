@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Koyu lacivert kokpit arka plan -->
+    <path
+        android:fillColor="#0B1220"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Dış halka (turkuaz-buz vurgusu - AYAZ) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="5"
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z" />
+    <!-- Stilize A harfi / yol perspektifi ve oynat üçgeni -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,28 L76,76 L64,76 L54,53 L44,76 L32,76 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M49,64 L61,70 L49,76 Z" />
+</vector>
